@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Portfolio Website</title>
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+  <header>
+  <nav>
+    <div class="logo">
+      <img src="./nameicon.webp" alt="">
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+
+    <ul id="nav-links">
+      <li><a href="#index.html" class="topul">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+ <main>
+  <section id="Home">
+  <div class="profile-info">
+    <div class="profile-icon">
+      <img src="./nameicon3.jpg" alt="Profile Icon" class="img1">
+    </div>
+
+    <div class="profile-text">
+      <h2>JOHN DORIS</h2>
+      <p class="profile-title">
+        IT Analyst  • GRC Analyst • Frontend Developer
+      </p>
+    </div>
+  </div>
+
+  <div class="button-container">
+<button class="firstbtn" id="firstbtn">More Biodata</button>
+<p class="output"></p>
+<p class="output"></p>
+<p class="output"></p>
+  </div>
+</section>
+
+    <!-- ABOUT SECTION -->
+<section id="about">
+<h2 class="abouth">About Me</h2>
+<p class="aboutp">
+I am an experienced IT Analyst and Head of IT with strong expertise in digital banking,
+cybersecurity, POS operations, IT governance, and mobile banking infrastructure.
+I currently support the digital transformation efforts at Office,
+ensuring stability, compliance, and innovation across all technology-driven services.
+</p>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+  <h2>Skills</h2>
+  
+  <div class="skills-list">
+    
+    <div class="skill-item">
+      <img src="./digital-banking.webp" alt="Digital Banking" class="img2">
+      <h3>Digital Banking Operations</h3>
+    </div>
+
+    <div class="skill-item">
+      <img src="./develop-icon.jpg" alt="Frontend Developer" class="img2">
+      <h3>WordPress / Frontend Development</h3>
+    </div>
+
+    <div class="skill-item">
+      <img src="./ATM.webp" alt="POS Support" class="img2">
+      <h3>ATM / POS Terminal Support</h3>
+    </div>
+
+    <div class="skill-item">
+      <img src="./CANVA.png" alt="Canva Design" class="img2">
+      <h3>Canva Design</h3>
+    </div>
+
+  
+</section>
+
+
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects-list">
+  <div class="proj">
+<div class="card">
+<h3>Mobile Banking App Rebuild</h3>
+<p>Coordinated app updates, APK deployment, testing, and Play Store policy compliance with AppZone.</p>
+</div>
+<div class="card">
+<h3>POS Merchant Expansion</h3>
+<p>Evaluated POS technology and supervised merchant onboarding to boost transaction volume.</p>
+</div>
+</div>
+<div class="proj">
+<div class="card">
+<h3>Digital Growth Strategy</h3>
+<p>Developed a strategic plan targeting ₦100M+ daily digital transaction volume nationwide.</p>
+</div>
+<div class="card">
+<h3>Performance Appraisal System</h3>
+<p>Built a staff appraisal workflow using WordPress.</p>
+</div>
+</div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+
+<h2 class="formh">Contact Me</h2>
+
+<form class="contact-form">
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="message">Message:</label>
+  <textarea id="message" name="message" rows="4" required></textarea>
+
+  <button type="submit">Send Message</button>
+
+
+</form>
+
+
+
+
+  
+</section>
+
+
+<footer>
+    <p>&copy; 2025 John Doris. All rights reserved.</p>
+  </footer>
+  </main>
+
+<script src="project.js"></script>
+</body>
+</html>
